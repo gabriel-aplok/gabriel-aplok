@@ -2,6 +2,8 @@
 
 self-taught graphics programmer, the "everything developer guy", and minecraft modder, my goal to launch my own game and contribute to open source community with my own projects.
 
+while I haven't yet created a game in my own engine, I keep recreating minecraft wiht mods to satisfy my desire to make games.
+
 <!--if you want to see my serious projects, [here we go](https://github.com/gabriel-aplok/gabriel-aplok/blob/main/PROJECTS.md).
 
 ## currently working on
