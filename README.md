@@ -1,3 +1,4 @@
+<!--
 # hello
 
 self-taught graphics programmer, the "everything developer guy", and minecraft modder, my goal to launch my own game and contribute to open source community with my own projects.
@@ -21,13 +22,11 @@ while I haven't yet created a game in my own engine, I keep recreating minecraft
 
 *currently exploring:* a bit of rust and zig to knwo the modern things lol, and vulkan and d3d12 for my personal game engine.
 
-<!--
 ## links
 
 - [youtube](https://www.youtube.com/GabrielAplok)
 - [x / twitter](https://x.com/GabrielAplok)
 - [itch.io](https://gabriel-aplok.itch.io)
--->
 
 <div align="center">
 
@@ -36,3 +35,6 @@ while I haven't yet created a game in my own engine, I keep recreating minecraft
 </div>
 
 ![profile views](https://komarev.com/ghpvc/?username=gabriel-aplok&color=FF4545&style=for-the-badge)
+-->
+
+<img alt="You may have a screen reader, but you still got rick rolled. Yes, this is a gif of Rick Astley's famous &quot;Never Gonna Give You Up&quot;." src="https://github.com/poteto/poteto/blob/master/nice.gif?raw=true" width="100%">
