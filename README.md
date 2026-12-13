@@ -5,13 +5,13 @@ self-taught graphics programmer, the "everything developer guy", and minecraft m
 
 while I haven't yet created a game in my own engine, I keep recreating minecraft wiht mods to satisfy my desire to make games.
 
-<!--if you want to see my serious projects, [here we go](https://github.com/gabriel-aplok/gabriel-aplok/blob/main/PROJECTS.md).
+if you want to see my serious projects, [here we go](https://github.com/gabriel-aplok/gabriel-aplok/blob/main/PROJECTS.md).
 
 ## currently working on
 
 - [kine engine](https://github.com/kine-engine) - game engine/framework entirely in C23.
 - [kolpa engine](https://github.com/kolpa-engine) - game engine/framework in C++ and C#
-- [firewave interactive](https://github.com/firewave-interactive) - my "team"-->
+- [firewave interactive](https://github.com/firewave-interactive) - my "team"
 
 ## stack
 
