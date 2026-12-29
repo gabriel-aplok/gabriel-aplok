@@ -37,4 +37,4 @@ if you want to see my serious projects, [here we go](https://github.com/gabriel-
 ![profile views](https://komarev.com/ghpvc/?username=gabriel-aplok&color=FF4545&style=for-the-badge)
 -->
 
-<img alt="You may have a screen reader, but you still got rick rolled. Yes, this is a gif of Rick Astley's famous &quot;Never Gonna Give You Up&quot;." src="https://github.com/poteto/poteto/blob/master/nice.gif?raw=true" width="100%">
+hi
